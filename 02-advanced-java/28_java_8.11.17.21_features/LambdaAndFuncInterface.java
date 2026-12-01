@@ -13,14 +13,17 @@
     Runnable () --> void
  */
 
-import java.lang.invoke.LambdaMetafactory;
 import java.util.Comparator;
 import java.util.function.Consumer;
 import java.util.function.Function;
 import java.util.function.Predicate;
 import java.util.function.Supplier;
 /*
-    * Functional Interface: is an interface which does contain single ABSTRACT method, multiple default and static methods
+    Lambda expressions: lambda expression is an anonymous function, that takes the parameters (optional), that processes
+    som logic inside it.
+
+
+    Functional Interface: is an interface which does contain single ABSTRACT method, multiple default and static methods
     *
     * Predicate<T> - test
     * Function<T, R> - apply
@@ -31,11 +34,9 @@ import java.util.function.Supplier;
 
  */
 
-public class FunctionalInterfacesExample {
+public class LambdaAndFuncInterface {
     public static void main(String[] args) {
 
-
-        LambdaMetafactory
         //Predicate usage and example
         System.out.println("Predicate<T> Example");
         Predicate<Integer> iseven = (n) -> (n%2 == 0);
