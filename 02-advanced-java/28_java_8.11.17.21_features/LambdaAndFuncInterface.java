@@ -13,6 +13,7 @@
     Runnable () --> void
  */
 
+import java.lang.invoke.LambdaMetafactory;
 import java.util.Comparator;
 import java.util.function.Consumer;
 import java.util.function.Function;
@@ -33,6 +34,8 @@ import java.util.function.Supplier;
 public class FunctionalInterfacesExample {
     public static void main(String[] args) {
 
+
+        LambdaMetafactory
         //Predicate usage and example
         System.out.println("Predicate<T> Example");
         Predicate<Integer> iseven = (n) -> (n%2 == 0);
