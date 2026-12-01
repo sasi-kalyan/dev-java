@@ -26,10 +26,10 @@ public class ProductController {
         );
     }
 
-    @GetMapping("/invoke-order")
-    public String invokeOrder(){
-        return "Order is initiated through (HTTP-Client) ---> WebClient";
-    }
+//    @GetMapping("/invoke-order")
+//    public String invokeOrder(){
+//        return "Order is initiated through (HTTP-Client) ---> WebClient";
+//    }
 
 
 }

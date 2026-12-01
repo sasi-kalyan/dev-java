@@ -8,7 +8,7 @@ service know (who is running where).
 2 components in Eureka configuration.
 
 Eureka server - that is central manager that tracks who is running where.
-this is the registry that stores the host, port and status of the servvices runnning where.
+this is the registry that stores the host, port and status of the services running where.
 
 @EnableEurekaServer
 - application.yml , we need to give some configs

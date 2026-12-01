@@ -41,10 +41,10 @@ public class OrderController {
     }
 
 
-    @GetMapping("/plaece-order")
+    @GetMapping("/place-order")
     public Object placeOrder(){
         var products = restTemplate.getForObject(
-                "http://product-service/api/products", List.class);
+                "http://product-service/api/products/products", List.class);
 
         return Map.of("orderId", UUID.randomUUID().toString(), "products", products);
     }
